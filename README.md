@@ -1,7 +1,14 @@
-### Hi there 👋
-I graduated with honours in Computer Science and Engineering at Politecnico
-di Milano. I have a solid background in software development and
-my current interests spans across computing architectures either implemented in ASICs and FPGAs. 
+Currently, I am a Staff Chip Design Engineer at chipmind, working at the intersection of AI and chip design—guiding software teams to build custom agentic EDA flows, supporting clients with SoC architecture and design space exploration, and mentoring junior hardware engineers.
+
+Over the past years, I have worked across the full hardware/software stack:
+
+- High-Reliability Embedded Systems (duagon): Led cocotb/Docker IP verification, maintained Altera FPGA designs for railway platforms, and managed a team of four to deliver A/B RTOS updates.
+
+- ASIC & AI Acceleration (Synthara AG): Designed RTL targeting GF22, drove FPGA prototyping and silicon bring-up for neural network accelerators, and architected the HW/SW co-design for ComputeRAM (featured in an ARM case study).
+
+- HPC & Reconfigurable Computing (Xilinx Research Labs): Developed hardware, firmware, and host software for ACCL on 100Gbps Alveo FPGAs, presented at Supercomputing'21.
+
+I earned my B.Sc. and M.Sc. in Computer Engineering cum laude from Politecnico di Milano, where I also published and presented CICERO, a custom multicore regex accelerator, at Embedded Systems Week (CASES)
 
 ![](https://img.shields.io/badge/OS-Ubuntu-informational?style=flat&logo=Ubuntu&logoColor=white&color=2bbc8a)
 ![](https://img.shields.io/badge/OS-Windows-informational?style=flat&logo=Windows&logoColor=white&color=2bbc8a)
